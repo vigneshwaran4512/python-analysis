@@ -1,0 +1,9 @@
+customer_id,age,gender,city,repeat_customer
+C001,25,Male,Chennai,Yes
+C002,32,Female,Bangalore,Yes
+C003,22,Male,Coimbatore,No
+C004,29,Female,Hyderabad,No
+C005,35,Male,Pune,Yes
+C006,27,Female,Chennai,No
+C007,41,Male,Mumbai,Yes
+C008,24,Female,Bangalore,No
